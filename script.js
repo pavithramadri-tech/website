@@ -288,14 +288,14 @@ function initTypingEffect() {
     setTimeout(typeWriter, 1000);
 }
 
-// Parallax effect for hero section
-window.addEventListener('scroll', () => {
-    const scrolled = window.pageYOffset;
-    const hero = document.querySelector('.hero');
-    if (hero) {
-        hero.style.transform = `translateY(${scrolled * 0.5}px)`;
-    }
-});
+// Parallax effect for hero section - DISABLED to prevent text overlap
+// window.addEventListener('scroll', () => {
+//     const scrolled = window.pageYOffset;
+//     const hero = document.querySelector('.hero');
+//     if (hero) {
+//         hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+//     }
+// });
 
 // Counter animation for stats
 function animateCounters() {
@@ -347,14 +347,16 @@ document.querySelectorAll('.btn').forEach(btn => {
     });
 });
 
-// Add hover effects to cards
+// Add hover effects to cards - OPTIMIZED to prevent text overlap
 document.querySelectorAll('.timeline-content, .skill-category, .education-item, .contact-item').forEach(card => {
     card.addEventListener('mouseenter', function() {
-        this.style.transform = 'translateY(-10px) scale(1.02)';
+        this.style.transform = 'translateY(-5px)';
+        this.style.zIndex = '10';
     });
     
     card.addEventListener('mouseleave', function() {
-        this.style.transform = 'translateY(0) scale(1)';
+        this.style.transform = 'translateY(0)';
+        this.style.zIndex = '1';
     });
 });
 
@@ -434,12 +436,12 @@ function debounce(func, wait) {
     };
 }
 
-// Apply debouncing to scroll events
-const debouncedScrollHandler = debounce(() => {
-    // Scroll-based animations and effects
-}, 10);
+// Apply debouncing to scroll events - DISABLED to prevent conflicts
+// const debouncedScrollHandler = debounce(() => {
+//     // Scroll-based animations and effects
+// }, 10);
 
-window.addEventListener('scroll', debouncedScrollHandler);
+// window.addEventListener('scroll', debouncedScrollHandler);
 
 // Add smooth reveal animation for sections
 function revealOnScroll() {
@@ -456,7 +458,8 @@ function revealOnScroll() {
     });
 }
 
-window.addEventListener('scroll', revealOnScroll);
+// DISABLED to prevent conflicts with other scroll listeners
+// window.addEventListener('scroll', revealOnScroll);
 
 // Initialize reveal on load
 revealOnScroll();
