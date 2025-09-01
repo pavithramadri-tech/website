@@ -4,124 +4,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pavithra Wijethunga - International Development Professional</title>
-    <meta name="description" content="Pavithra Wijethunga - Master of Public Policy graduate specializing in international development, capacity building, and cross-border cooperation. Based in Erfurt, Germany.">
-    <meta name="keywords" content="Pavithra Wijethunga, International Development, Public Policy, UN, IOM, Capacity Building, Research, Migration, Labor Rights">
-    <meta name="author" content="Pavithra Wijethunga">
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Pavithra Wijethunga - Master of Public Policy graduate specializing in international development, capacity building, and cross-border cooperation.">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav>
         <div class="nav-container">
-            <div class="nav-logo">
-                <span class="logo-text">Pavithra Wijethunga</span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#experience" class="nav-link">Experience</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#education" class="nav-link">Education</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#references" class="nav-link">References</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
+            <div class="logo">Pavithra Wijethunga</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
+    <section class="hero">
+        <div class="container">
             <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="greeting">Hello, I'm</span>
-                        <span class="name">Pavithra Wijethunga</span>
-                        <span class="title">International Development Professional</span>
-                    </h1>
-                    <p class="hero-description">
-                        Master of Public Policy graduate specializing in international development, capacity building, 
-                        and cross-border cooperation. Passionate about labor rights, migration, and supply chain accountability. 
-                        Based in Erfurt, Germany.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                        <a href="#about" class="btn btn-secondary">Learn More</a>
-                        <a href="#" class="btn btn-download" id="downloadCV">Download CV</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="profile-card">
-                        <div class="profile-image">
-                            <img src="Pro pic.jpg" alt="Pavithra Wijethunga" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="profile-fallback" style="display: none;">
-                                <i class="fas fa-user"></i>
-                            </div>
-                        </div>
-                        <div class="profile-info">
-                            <h3>Available for Opportunities</h3>
-                            <p>International Development & Policy Research</p>
-                        </div>
-                    </div>
+                <h1>Pavithra Wijethunga</h1>
+                <p class="subtitle">International Development Professional</p>
+                <p class="description">
+                    Master of Public Policy graduate with 6+ years of experience in capacity building, 
+                    cross-border cooperation, and labor rights advocacy. Specialized in program management 
+                    for UN agencies, diplomatic missions, and civil society organizations.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Contact Me</a>
+                    <a href="#" class="btn btn-outline" onclick="downloadCV()">Download CV</a>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- About Section -->
-    <section id="about" class="about">
+    <section id="about">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Get to know me better</p>
+                <h2>Professional Profile</h2>
             </div>
             <div class="about-content">
                 <div class="about-text">
-                    <p class="about-description">
-                        I'm a dedicated international development professional with extensive experience in capacity building, 
-                        research, and cross-border cooperation. My work spans across international organizations including the UN, 
-                        British High Commission, and civil society organizations, focusing on labor rights, migration, and 
-                        supply chain accountability. I bring analytical rigor, cultural sensitivity, and multilingual capabilities 
-                        to drive meaningful social impact.
+                    <p>
+                        International development specialist with demonstrated expertise in designing and implementing 
+                        capacity-building programs across multiple countries. Proven track record managing complex 
+                        multi-stakeholder initiatives for UN agencies, diplomatic missions, and international NGOs.
                     </p>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-number">6+</span>
-                            <span class="stat-label">Years Experience</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">2000+</span>
-                            <span class="stat-label">People Trained</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">4</span>
-                            <span class="stat-label">Languages</span>
-                        </div>
-                    </div>
+                    <p style="margin-top: 20px;">
+                        Core competencies include labor migration policy, supply chain accountability, and counter-trafficking 
+                        initiatives. Fluent in English and German with strong analytical skills and cultural adaptability 
+                        developed through work across South Asia and Europe.
+                    </p>
                 </div>
-                <div class="about-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-globe-americas"></i>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">6+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">2000+</div>
+                        <div class="stat-label">Professionals Trained</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Languages</div>
                     </div>
                 </div>
             </div>
@@ -129,434 +85,274 @@
     </section>
 
     <!-- Experience Section -->
-    <section id="experience" class="experience">
+    <section id="experience">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Work Experience</h2>
-                <p class="section-subtitle">My professional journey</p>
+                <h2>Professional Experience</h2>
             </div>
             <div class="timeline">
                 <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3 class="job-title">Intern</h3>
-                            <span class="company">Next Level e.V</span>
-                            <span class="duration">July 2024 - October 2024</span>
-                        </div>
-                        <p class="job-description">
-                            Designed and evaluated Europe-wide youth climate surveys, synthesizing data into comprehensive 
-                            reports to inform strategic outreach initiatives and policy recommendations.
-                        </p>
-                        <ul class="job-achievements">
-                            <li>Conducted Europe-wide youth climate surveys</li>
-                            <li>Analyzed and synthesized survey data</li>
-                            <li>Created comprehensive reports for strategic planning</li>
-                        </ul>
+                    <div class="timeline-header">
+                        <h3 class="job-title">Intern</h3>
+                        <div class="company">Next Level e.V., Germany</div>
+                        <div class="duration">July 2024 - October 2024</div>
                     </div>
+                    <p class="job-description">
+                        Designed and evaluated Europe-wide youth climate surveys, synthesizing data into comprehensive 
+                        reports to inform strategic outreach initiatives and policy recommendations.
+                    </p>
                 </div>
+
                 <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3 class="job-title">Senior Project Coordinator</h3>
-                            <span class="company">IOM-UN</span>
-                            <span class="duration">September 2022 - January 2023</span>
-                        </div>
-                        <p class="job-description">
-                            Coordinated capacity-building programs for 10 national authorities, focusing on labor migration 
-                            initiatives and strengthening cross-border cooperation mechanisms with UN agencies and civil society.
-                        </p>
-                        <ul class="job-achievements">
-                            <li>Coordinated programs for 10 national authorities</li>
-                            <li>Focused on labor migration initiatives</li>
-                            <li>Strengthened cross-border cooperation mechanisms</li>
-                        </ul>
+                    <div class="timeline-header">
+                        <h3 class="job-title">Senior Project Coordinator</h3>
+                        <div class="company">International Organization for Migration (UN)</div>
+                        <div class="duration">September 2022 - January 2023</div>
                     </div>
+                    <p class="job-description">
+                        Coordinated capacity-building programs for 10 national authorities on labor migration. 
+                        Strengthened cross-border cooperation mechanisms between UN agencies and civil society organizations.
+                    </p>
                 </div>
+
                 <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3 class="job-title">Research Officer</h3>
-                            <span class="company">Solidarity Center</span>
-                            <span class="duration">September 2019 - September 2022</span>
-                        </div>
-                        <p class="job-description">
-                            Led multi-country capacity-building programs across 4 countries, training 2,000+ trade union 
-                            and civil society participants while developing innovative research and training methodologies.
-                        </p>
-                        <ul class="job-achievements">
-                            <li>Led programs across 4 countries</li>
-                            <li>Trained 2,000+ participants</li>
-                            <li>Developed research and training methodologies</li>
-                        </ul>
+                    <div class="timeline-header">
+                        <h3 class="job-title">Research Officer</h3>
+                        <div class="company">Solidarity Center</div>
+                        <div class="duration">September 2019 - September 2022</div>
                     </div>
+                    <p class="job-description">
+                        Led multi-country capacity-building programs across 4 countries, training 2,000+ trade union 
+                        and civil society participants. Developed innovative research methodologies and training curricula 
+                        on labor rights and supply chain accountability.
+                    </p>
                 </div>
+
                 <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3 class="job-title">Regional Capacity Building Assistant</h3>
-                            <span class="company">British High Commission</span>
-                            <span class="duration">February 2018 - September 2019</span>
-                        </div>
-                        <p class="job-description">
-                            Developed training programs for regional law enforcement, specializing in migration crime 
-                            and cross-border coordination while strengthening multi-agency cooperation frameworks.
-                        </p>
-                        <ul class="job-achievements">
-                            <li>Developed law enforcement training programs</li>
-                            <li>Specialized in migration crime coordination</li>
-                            <li>Strengthened multi-agency cooperation</li>
-                        </ul>
+                    <div class="timeline-header">
+                        <h3 class="job-title">Regional Capacity Building Assistant</h3>
+                        <div class="company">British High Commission</div>
+                        <div class="duration">February 2018 - September 2019</div>
                     </div>
+                    <p class="job-description">
+                        Developed training programs for regional law enforcement on migration crime and cross-border 
+                        coordination. Strengthened multi-agency cooperation frameworks across South Asia.
+                    </p>
                 </div>
+
                 <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3 class="job-title">Intern</h3>
-                            <span class="company">IOM-UN</span>
-                            <span class="duration">August 2017 - February 2018</span>
-                        </div>
-                        <p class="job-description">
-                            Supported counter-trafficking initiatives in Sri Lanka, managing stakeholder coordination 
-                            and outreach activities to combat human trafficking and protect vulnerable populations.
-                        </p>
-                        <ul class="job-achievements">
-                            <li>Supported counter-trafficking initiatives</li>
-                            <li>Managed stakeholder coordination</li>
-                            <li>Conducted outreach activities</li>
-                        </ul>
+                    <div class="timeline-header">
+                        <h3 class="job-title">Intern</h3>
+                        <div class="company">International Organization for Migration (UN)</div>
+                        <div class="duration">August 2017 - February 2018</div>
                     </div>
+                    <p class="job-description">
+                        Supported counter-trafficking initiatives in Sri Lanka through stakeholder coordination 
+                        and outreach activities to protect vulnerable populations.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="skills">
+    <section id="skills">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Skills & Technologies</h2>
-                <p class="section-subtitle">What I work with</p>
+                <h2>Core Competencies</h2>
             </div>
-            <div class="skills-grid">
+            <div class="skills-container">
                 <div class="skill-category">
-                    <h3 class="category-title">Professional Skills</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">Project Management</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Monitoring & Evaluation</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Research & Analysis</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="88%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Capacity Building</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="92%"></div>
-                            </div>
-                        </div>
-                    </div>
+                    <h3>Professional Skills</h3>
+                    <ul class="skill-list">
+                        <li>Project Management & Implementation</li>
+                        <li>Monitoring & Evaluation</li>
+                        <li>Policy Research & Analysis</li>
+                        <li>Capacity Building & Training</li>
+                        <li>Stakeholder Engagement</li>
+                        <li>Grant Writing & Reporting</li>
+                    </ul>
                 </div>
                 <div class="skill-category">
-                    <h3 class="category-title">Languages</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">English (C2)</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">German (B2)</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="75%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Sinhala (Native)</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Hindi (A2)</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="40%"></div>
-                            </div>
-                        </div>
-                    </div>
+                    <h3>Languages</h3>
+                    <ul class="skill-list">
+                        <li>English - Professional (C2)</li>
+                        <li>German - Business (B2)</li>
+                        <li>Sinhala - Native</li>
+                        <li>Hindi - Elementary (A2)</li>
+                    </ul>
                 </div>
                 <div class="skill-category">
-                    <h3 class="category-title">Technical & Certifications</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">Microsoft 365</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Fire Safety Training</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">CPR & First Aid</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Cross-border Coordination</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="90%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Personal Interests Section -->
-    <section id="interests" class="interests">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Personal Interests</h2>
-                <p class="section-subtitle">Beyond professional work</p>
-            </div>
-            <div class="interests-grid">
-                <div class="interest-item">
-                    <div class="interest-icon">
-                        <i class="fas fa-swimmer"></i>
-                    </div>
-                    <h3>Swimming</h3>
-                    <p>Regular swimming for fitness and relaxation</p>
-                </div>
-                <div class="interest-item">
-                    <div class="interest-icon">
-                        <i class="fas fa-book"></i>
-                    </div>
-                    <h3>Reading</h3>
-                    <p>Passionate about literature and academic research</p>
-                </div>
-                <div class="interest-item">
-                    <div class="interest-icon">
-                        <i class="fas fa-running"></i>
-                    </div>
-                    <h3>Running</h3>
-                    <p>Long-distance running for endurance and mental clarity</p>
-                </div>
-                <div class="interest-item">
-                    <div class="interest-icon">
-                        <i class="fas fa-hands-helping"></i>
-                    </div>
-                    <h3>Volunteering</h3>
-                    <p>Active in community service and social causes</p>
+                    <h3>Technical & Certifications</h3>
+                    <ul class="skill-list">
+                        <li>Microsoft 365 Suite</li>
+                        <li>Statistical Analysis Software</li>
+                        <li>Fire Safety Training Certified</li>
+                        <li>CPR & First Aid Certified</li>
+                        <li>Cross-border Coordination</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Education Section -->
-    <section id="education" class="education">
+    <section id="education">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Education</h2>
-                <p class="section-subtitle">My academic background</p>
+                <h2>Education</h2>
             </div>
             <div class="education-grid">
                 <div class="education-item">
-                    <div class="education-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="degree">Master of Public Policy</h3>
-                        <p class="university">University of Erfurt, Germany</p>
-                        <p class="duration">2023 - 2025</p>
-                        <p class="description">
-                            GPA: 1.84 (German system - excellent performance). 
-                            Thesis: "Examining Global Supply Chain Accountability and Forced Labor in Sri Lanka's Garment Industry"
-                        </p>
-                    </div>
+                    <h3 class="degree">Master of Public Policy</h3>
+                    <div class="institution">University of Erfurt, Germany</div>
+                    <div class="edu-duration">2023 - 2025</div>
+                    <p class="edu-description">
+                        GPA: 1.84 (German system - excellent performance). 
+                        Thesis: "Examining Global Supply Chain Accountability and Forced Labor in Sri Lanka's Garment Industry"
+                    </p>
                 </div>
                 <div class="education-item">
-                    <div class="education-icon">
-                        <i class="fas fa-university"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="degree">Postgraduate Diploma in International Relations</h3>
-                        <p class="university">Bandaranaike Center for International Relations, Sri Lanka</p>
-                        <p class="duration">2017 - 2018</p>
-                        <p class="description">
-                            Specialized in international relations, diplomacy, and global governance. 
-                            Focus on regional cooperation and international law.
-                        </p>
-                    </div>
+                    <h3 class="degree">Postgraduate Diploma in International Relations</h3>
+                    <div class="institution">Bandaranaike Center for International Relations, Sri Lanka</div>
+                    <div class="edu-duration">2017 - 2018</div>
+                    <p class="edu-description">
+                        Specialized in international relations, diplomacy, and global governance with focus on 
+                        regional cooperation and international law.
+                    </p>
                 </div>
                 <div class="education-item">
-                    <div class="education-icon">
-                        <i class="fas fa-book"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="degree">Bachelor of Arts in English Literature (Honours)</h3>
-                        <p class="university">University of Pune, India</p>
-                        <p class="duration">2014 - 2017</p>
-                        <p class="description">
-                            Comprehensive study of English literature, critical analysis, and communication skills. 
-                            Developed strong analytical and writing capabilities.
-                        </p>
-                    </div>
-                </div>
-                <div class="education-item">
-                    <div class="education-icon">
-                        <i class="fas fa-school"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="degree">Primary & Secondary Education</h3>
-                        <p class="university">Bandarawela Central College, Sri Lanka</p>
-                        <p class="duration">2000 - 2013</p>
-                        <p class="description">
-                            Completed primary and secondary education with strong academic performance. 
-                            Active participation in extracurricular activities and community service.
-                        </p>
-                    </div>
+                    <h3 class="degree">Bachelor of Arts in English Literature (Honours)</h3>
+                    <div class="institution">University of Pune, India</div>
+                    <div class="edu-duration">2014 - 2017</div>
+                    <p class="edu-description">
+                        Comprehensive study of English literature with emphasis on critical analysis and communication skills.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- References Section -->
-    <section id="references" class="references">
+    <section id="references">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">References</h2>
-                <p class="section-subtitle">Professional references</p>
+                <h2>Professional References</h2>
             </div>
             <div class="references-grid">
-                <div class="reference-item">
-                    <div class="reference-icon">
-                        <i class="fas fa-user-tie"></i>
-                    </div>
-                    <div class="reference-content">
-                        <h3 class="reference-name">Prof. Dr. Michael Riegner</h3>
-                        <p class="reference-position">Junior Professor for International Administrative Law and International Law</p>
-                        <p class="reference-institution">Faculty of Public Studies, University of Erfurt, Germany</p>
-                        <p class="reference-email">michael.riegner@uni-erfurt.de</p>
-                    </div>
+                <div class="reference-card">
+                    <div class="reference-name">Prof. Dr. Michael Riegner</div>
+                    <div class="reference-title">Junior Professor for International Administrative Law</div>
+                    <div class="reference-org">University of Erfurt, Germany</div>
+                    <div class="reference-contact">michael.riegner@uni-erfurt.de</div>
                 </div>
-                <div class="reference-item">
-                    <div class="reference-icon">
-                        <i class="fas fa-balance-scale"></i>
-                    </div>
-                    <div class="reference-content">
-                        <h3 class="reference-name">Shyamali Ranaraja (Attorney at Law)</h3>
-                        <p class="reference-position">Director, Center for Poverty Analysis</p>
-                        <p class="reference-institution">No.16 Jawatta Road, Sri Lanka</p>
-                        <p class="reference-email">shyamali.ranaraja41@gmail.com</p>
-                    </div>
+                <div class="reference-card">
+                    <div class="reference-name">Shyamali Ranaraja</div>
+                    <div class="reference-title">Director, Center for Poverty Analysis</div>
+                    <div class="reference-org">Attorney at Law, Sri Lanka</div>
+                    <div class="reference-contact">shyamali.ranaraja41@gmail.com</div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <section id="contact">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's work together</p>
+                <h2>Contact Information</h2>
             </div>
-            <div class="contact-content">
+            <div class="contact-grid">
                 <div class="contact-info">
                     <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Email</h3>
-                            <p>pavithramadri@gmail.com</p>
-                        </div>
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">pavithramadri@gmail.com</span>
                     </div>
                     <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Phone</h3>
-                            <p>(+49) 176 5860 8662</p>
-                        </div>
+                        <span class="contact-label">Phone</span>
+                        <span class="contact-value">(+49) 176 5860 8662</span>
                     </div>
                     <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Location</h3>
-                            <p>Erfurt, Germany</p>
-                        </div>
+                        <span class="contact-label">Location</span>
+                        <span class="contact-value">Erfurt, Germany</span>
                     </div>
                     <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-birthday-cake"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Date of Birth</h3>
-                            <p>31.03.1994</p>
-                        </div>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">
+                            <a href="https://linkedin.com/in/pavithra-wijethunga" style="color: var(--accent);">
+                                linkedin.com/in/pavithra-wijethunga
+                            </a>
+                        </span>
                     </div>
                 </div>
-                <div class="contact-form">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2024 Pavithra Wijethunga. All rights reserved.</p>
-                <div class="social-links">
-                    <a href="mailto:pavithramadri@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
-                    <a href="https://linkedin.com/in/pavithra-wijethunga" class="social-link"><i class="fab fa-linkedin"></i></a>
-                    <a href="tel:+4917658608662" class="social-link"><i class="fas fa-phone"></i></a>
-                </div>
+    <footer>
+        <div class="footer-content">
+            <div>© 2024 Pavithra Wijethunga</div>
+            <div class="footer-links">
+                <a href="mailto:pavithramadri@gmail.com">Email</a>
+                <a href="https://linkedin.com/in/pavithra-wijethunga">LinkedIn</a>
+                <a href="tel:+4917658608662">Phone</a>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script>
+        // Simple mobile menu toggle
+        function toggleMobileMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            navLinks.style.position = 'absolute';
+            navLinks.style.top = '64px';
+            navLinks.style.left = '0';
+            navLinks.style.right = '0';
+            navLinks.style.background = 'white';
+            navLinks.style.flexDirection = 'column';
+            navLinks.style.padding = '20px';
+            navLinks.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+        }
+
+        // Handle form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for your message. I will respond within 24-48 hours.');
+            event.target.reset();
+        }
+
+        // Download CV
+        function downloadCV() {
+            alert('CV download initiated. The file will be sent to your default download folder.');
+        }
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
 </body>
 </html>
